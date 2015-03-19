@@ -13,13 +13,13 @@ meteor create helloworld
 
 You should have this output :
 
-<code>
+``
 helloworld: created.                          
 
 To run your new app:                          
   cd helloworld                               
   meteor
-</code>
+``
 
 You can follow these instruction to see that your app is working : 
 
