@@ -22,10 +22,31 @@ You should have this output :
 You can follow these instruction to see that your app is working : 
 
 ``` bash
-cd helloworld                               
+cd helloworld
 meteor
 ```
 
 To see if everything is ok,  go to (http:localhost:3000) with your browser. You should see the following :
 
 ![Fisrt meteor app](https://github.com/christophe-marteau/ethereum/blob/master/wiki/Fisrt%20meteor%20app.png)
+
+You have to add the ethereum javascript library to your meteor environment to continue : 
+
+``` bash
+cd helloworld
+meteor add ethereum:js
+```
+You should have this output :
+
+>                                              
+>Changes to your project's package version selections:
+>                                              
+>3stack:bignumber  added, version 2.0.0        
+>ethereum:js       added, version 0.1.0
+>
+>                                              
+>ethereum:js: Ethereum JavaScript API, middleware to talk to a ethreum node over RPC
+
+Congratulation, you are now ready to create your first ethereum "Hello World" Dapp !
+
+### Creating a basic ethereum Dapp "hello world"
