@@ -2,3 +2,5 @@ In this tutorial, we will initialize a "meteor" environment with ethereum javasc
 
 > The ethereum javascript is under development and some informations are impossible to retrieve at the moment (undefined)
 
+### Initializing a "meteor" environment
+First, be sure that you have installed "meteor".
