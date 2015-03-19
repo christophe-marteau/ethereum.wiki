@@ -7,9 +7,9 @@ First, be sure that you have installed "[meteor](https://github.com/christophe-m
 
 For initializing a meteo environment, we execute the following command : 
 
-<code bash>
+``` bash
 meteor create helloworld
-</code>
+```
 
 You should have this output :
 
@@ -23,7 +23,7 @@ To run your new app:
 
 You can follow these instruction to see that your app is working : 
 
-<code bash>
+``` bash
 cd helloworld                               
 meteor
-</code>
+```
