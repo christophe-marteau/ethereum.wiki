@@ -17,4 +17,4 @@ curl https://install.meteor.com/ | sh
 </code>
 
 ## List of tutorials and examples 
-  * [Basic Hello World with meteor](https://github.com/christophe-marteau/ethereum/wiki/Basic-Hello-World with-meteor)
+  * [Basic ethereum "Hello World" with meteor](https://github.com/christophe-marteau/ethereum/wiki/Basic-Hello-World with-meteor)
