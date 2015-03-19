@@ -64,3 +64,7 @@ nodeSettings = {
                  "port": "8080"         // Ethereum node json port
                }
 ```
+
+In your browser, you should see one of the following things :
+
+![Hello world Dapp - Offline state](https://github.com/christophe-marteau/ethereum/blob/master/wiki/hello%20world%20dapp%20offline.png)! [Hello world Dapp - Online state](https://github.com/christophe-marteau/ethereum/blob/master/wiki/hello%20world%20dapp%20online.png)
