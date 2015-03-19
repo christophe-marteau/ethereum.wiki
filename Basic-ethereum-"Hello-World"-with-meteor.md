@@ -53,3 +53,14 @@ Congratulation, you are now ready to create your first ethereum "Hello World" Da
 ### Creating a basic ethereum Dapp "hello world"
 
 Here is the hello world : [helloworld](https://github.com/christophe-marteau/ethereum/tree/master/helloWorld)
+
+To use it, you have to copy files in your meteor environment and set the ethereum node address and port in the "lib/nodeSettings.js" file.
+
+For example : 
+
+``` javascript
+nodeSettings = {
+                 "host": "192.168.0.1", // Ethereum node json address
+                 "port": "8080"         // Ethereum node json port
+               }
+```
