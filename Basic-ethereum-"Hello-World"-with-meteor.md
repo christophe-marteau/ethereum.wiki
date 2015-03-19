@@ -1,4 +1,4 @@
 In this tutorial, we will initialize a "meteor" environment with ethereum javascript libraries and create a basic "hello world". This "Hello World Dapp" will just print some ethereum info (API version, Client version, etc ...) and check if we can join the ethereum node or not.
 
-:!: The ethereum javascript is under development and some informations are impossible to retrieve at the moment (undefined)
+> The ethereum javascript is under development and some informations are impossible to retrieve at the moment (undefined)
 
