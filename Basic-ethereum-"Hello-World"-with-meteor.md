@@ -4,3 +4,23 @@ In this tutorial, we will initialize a "meteor" environment with ethereum javasc
 
 ### Initializing a "meteor" environment
 First, be sure that you have installed "[meteor](https://github.com/christophe-marteau/ethereum/wiki/Ethereum-Dapp-examples-and-tutorials#installing-meteor)".
+
+For initializing a meteo environment, we execute the following command : 
+<code bash>
+meteor create helloworld
+</code>
+
+You should have this output :
+<code>
+helloworld: created.                          
+
+To run your new app:                          
+  cd helloworld                               
+  meteor
+</code>
+
+You can follow these instruction to see that your app is working : 
+<code bash>
+cd helloworld                               
+meteor
+</code>
