@@ -52,6 +52,4 @@ Congratulation, you are now ready to create your first ethereum "Hello World" Da
 
 ### Creating a basic ethereum Dapp "hello world"
 
-Here is the hello world : 
-
-![css](https://github.com/christophe-marteau/ethereum/blob/master/helloWorld/helloWorld.css)
+Here is the hello world : [helloworld](https://github.com/christophe-marteau/ethereum/tree/master/helloWorld)
