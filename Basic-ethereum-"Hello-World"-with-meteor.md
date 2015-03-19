@@ -36,6 +36,7 @@ You have to add the ethereum javascript library to your meteor environment to co
 cd helloworld
 meteor add ethereum:js
 ```
+
 You should have this output :
 
 >                                              
@@ -50,3 +51,7 @@ You should have this output :
 Congratulation, you are now ready to create your first ethereum "Hello World" Dapp !
 
 ### Creating a basic ethereum Dapp "hello world"
+
+Here is the hello world : 
+
+![css](https://github.com/christophe-marteau/ethereum/blob/master/helloWorld/helloWorld.css)
