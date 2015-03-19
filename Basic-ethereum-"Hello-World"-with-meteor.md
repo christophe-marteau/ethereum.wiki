@@ -25,3 +25,6 @@ You can follow these instruction to see that your app is working :
 cd helloworld                               
 meteor
 ```
+
+To see if everything is ok,  go to (http:localhost:3000) with your browser. You should see the following :
+![Fisrt meteor app](https://github.com/christophe-marteau/ethereum/blob/master/wiki/Fisrt%20meteor%20app.png)
