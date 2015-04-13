@@ -1,6 +1,15 @@
-In this tutorial, we will initialize a "meteor" environment with ethereum javascript libraries and create a basic "hello world". This "Hello World Dapp" will just print some ethereum info (API version, Client version, etc ...) and check if we can join the ethereum node or not.
+In this tutorial, we will install and initialize a "meteor" environment with ethereum javascript libraries and create a basic "hello world". This "Hello World Dapp" will just print some ethereum info (API version, Client version, etc ...) and check if we can join the ethereum node or not.
 
 > The ethereum javascript is under development and some informations are impossible to retrieve at the moment (undefined)
+
+### Installing "meteor"
+Before beginning to use the examples, you need to install "[meteor](https://www.meteor.com)".
+
+To install "meteor", just executes this line as root (or with sudo)
+
+<code bash>
+curl https://install.meteor.com/ | sh
+</code>
 
 ### Initializing a "meteor" environment
 First, be sure that you have installed "[meteor](https://github.com/christophe-marteau/ethereum/wiki/Ethereum-Dapp-examples-and-tutorials#installing-meteor)".
