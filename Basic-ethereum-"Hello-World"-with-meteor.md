@@ -61,7 +61,7 @@ Congratulation, you are now ready to create your first ethereum "Hello World" Da
 
 ### Creating a basic ethereum Dapp "hello world"
 
-Here is the hello world : [helloworld](https://github.com/christophe-marteau/ethereum/tree/master/helloWorld-meteor)
+Here is the hello world : [helloworld-meteor](https://github.com/christophe-marteau/ethereum/tree/master/helloWorld-meteor)
 
 To use it, you have to copy files ([helloworld.css](https://github.com/christophe-marteau/ethereum/blob/master/helloworld/helloworld.css), [helloworld.html](https://github.com/christophe-marteau/ethereum/blob/master/helloworld/helloworld.html), [helloworld.js](https://github.com/christophe-marteau/ethereum/blob/master/helloworld/helloworld.js) and [lib/settings.js](https://github.com/christophe-marteau/ethereum/blob/master/helloworld/lib/settings.js)) in your meteor environment and set the ethereum node address and port in the "lib/settings.js" file.
 
