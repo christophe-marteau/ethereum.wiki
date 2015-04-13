@@ -2,5 +2,6 @@ In this tutorial, we will just launch a basic "hello world" written in javascrip
 
 > The ethereum javascript is under development and some informations are impossible to retrieve at the moment (undefined). This helloworld has only be tested on chrome.
 
+You can get the helloworld-js source here : [helloworld-js](https://github.com/christophe-marteau/ethereum/tree/master/helloWorld-js).
 
 To see if everything is ok, go to (file:///path/to/helloworld-js/index.html) with your browser. You should see the following :
