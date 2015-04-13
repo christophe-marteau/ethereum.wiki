@@ -7,14 +7,6 @@ You can follow this link to "[ethereum wiki](https://github.com/ethereum/wiki/wi
 
 I advise to begin with "cpp-ethereum" on ubuntu : "[Installing clients](https://github.com/ethereum/cpp-ethereum/wiki/Installing%20Clients)"
 
-### Installing "meteor"
-Before beginning to use the examples, you need to install "[meteor](https://www.meteor.com)".
-
-To install "meteor", just executes this line as root (or with sudo)
-
-<code bash>
-curl https://install.meteor.com/ | sh
-</code>
-
 ## List of tutorials and examples 
+  * [Basic ethereum "Hello World"](https://github.com/christophe-marteau/ethereum/wiki/Basic-ethereum-%22Hello-World%22)
   * [Basic ethereum "Hello World" with meteor](https://github.com/christophe-marteau/ethereum/wiki/Basic-ethereum-%22Hello-World%22-with-meteor)
