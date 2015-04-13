@@ -4,4 +4,10 @@ In this tutorial, we will just launch a basic "hello world" written in javascrip
 
 You can get the helloworld-js source here : [helloworld-js](https://github.com/christophe-marteau/ethereum/tree/master/helloWorld-js).
 
-To see if everything is ok, go to (file:///path/to/helloworld-js/index.html) with your browser. You should see the following :
+To see if everything is ok, go to (file:///path/to/helloworld-js/index.html) with your browser. You should see the following : 
+
+![Hello World Index.html](https://github.com/christophe-marteau/ethereum/blob/master/wiki/hello%20world%20js%20dapp%20index.png)
+
+![Hello World js offline](https://github.com/christophe-marteau/ethereum/blob/master/wiki/hello%20world%20js%20dapp%20about%20offline.png)
+
+![Hello World js online](https://github.com/christophe-marteau/ethereum/blob/master/wiki/hello%20world%20js%20dapp%20about%20online.png)
