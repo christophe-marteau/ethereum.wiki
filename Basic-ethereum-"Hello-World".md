@@ -4,6 +4,8 @@ In this tutorial, we will just launch a basic "hello world" written in javascrip
 
 You can get the helloworld-js source here : [helloworld-js](https://github.com/christophe-marteau/ethereum/tree/master/helloWorld-js).
 
+> For go-ethereum, you must set "--rpccorsdomain 'null'" option to avoid an "XMLHttpRequest" error.
+
 To see if everything is ok, go to (file:///path/to/helloworld-js/index.html) with your browser. You should see the following : 
 
 ![Hello World Index.html](https://github.com/christophe-marteau/ethereum/blob/master/wiki/hello%20world%20js%20dapp%20index.png)
